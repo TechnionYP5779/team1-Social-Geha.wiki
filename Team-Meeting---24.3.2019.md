@@ -7,3 +7,6 @@ The aforementioned network will assist patients and their loved one during the p
 * Recovery at home
 
 The team has made in the decision (via a vote) to go forth with this project. In order to do so, we'll speak to Yedidyah who was also previously involved. Afterward, we'll speak to Or, a student who has insights regarding patients' needs. Finally, we'll talk to Dror (our contact) in order to start off the project
+
+Resulting Issues:
+
