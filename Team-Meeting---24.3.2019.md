@@ -1,7 +1,9 @@
 In attendance: 
 Matan, Saifun, Shai
 
-Topics of Discussion: The possibility of collaborating with Geha Hospital's Mental Health ward in the creation of a one-of-a-kind Social Network. 
+Topics of Discussion: 
+
+The possibility of collaborating with Geha Hospital's Mental Health ward in the creation of a one-of-a-kind Social Network. 
 The aforementioned network will assist patients and their loved one during the periods of:
 * Predating the admittance
 * Admittance to the ward
